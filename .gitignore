@@ -1,0 +1,22 @@
+# Environnement & secrets
+.env
+*.env.local
+
+# Python & environnements virtuels
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Stockage local & sauvegardes DB
+storage/documents/
+storage/generated-courses/
+*.dump
+*.bak
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
